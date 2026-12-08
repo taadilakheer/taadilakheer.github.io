@@ -1,0 +1,96 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0B0B0C"><title>احسب سعرك الحقيقي | تعديل أخير</title><meta name="description" content="حاسبة السعر: ساعاتك، سعر ساعتك، ساعات التعديل الحقيقية، ونسبة التكاليف — وطلع الفلوس اللي بتوصلك، وسعر ساعتك الحقيقي، والسعر اللي كان لازم تقوله."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<style>
+.calc{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:18px;margin-bottom:14px}
+.calc label{display:block;font-weight:800;font-size:.95rem;margin:12px 0 6px}
+.calc label:first-child{margin-top:0}
+.calc .hint{color:var(--m);font-weight:400;font-size:.8rem;display:block;margin-top:2px}
+.calc input{width:100%;font:inherit;font-weight:800;font-size:1.15rem;background:var(--c2);color:var(--t);border:1px solid var(--b);border-radius:14px;padding:12px 14px;text-align:center}
+.calc input:focus{outline:none;border-color:var(--y)}
+.res{display:grid;grid-template-columns:1fr;gap:10px;margin:6px 0 4px}
+.r{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:16px 18px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.r span{color:var(--m);font-size:.9rem;font-weight:700}
+.r b{font-size:1.7rem;font-weight:900;color:var(--y);white-space:nowrap}
+.r.hi{background:var(--y);border-color:var(--y)}
+.r.hi span{color:#3a2f00}.r.hi b{color:#111}
+.f{color:var(--m);font-size:.85rem;line-height:1.9;margin-top:10px}
+.fl{padding:10px 0;border-bottom:1px solid var(--b)}
+.fl:last-child{border-bottom:0}
+.fl span{display:block;font-size:.9rem;color:#E8E8EA;font-weight:700;margin-bottom:7px;line-height:1.6}
+.fl code{display:block;font-family:ui-monospace,SFMono-Regular,monospace;background:var(--c2);border:1px solid var(--b);border-radius:10px;padding:9px 12px;color:var(--y);font-size:.9rem;direction:ltr;text-align:left;letter-spacing:.2px}
+.ex{background:var(--c2);border:1px solid var(--b);border-radius:20px;padding:18px;margin-bottom:12px}
+.ex h3{font-size:1rem;font-weight:900;color:var(--y);margin-bottom:10px}
+.ex table{width:100%;border-collapse:collapse}
+.ex td{padding:7px 0;border-bottom:1px solid var(--b);font-size:.95rem}
+.ex tr:last-child td{border-bottom:0}
+.ex td:last-child{text-align:left;font-weight:900;white-space:nowrap}
+.ex .big td{color:var(--y);font-size:1.05rem}
+.more{display:block;margin:6px 0 10px;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:14px 16px;font-size:.92rem;font-weight:800;color:var(--y);text-align:center}
+</style></head><body>
+<header class="top"><div class="wrap"><a href="./" class="logo"><i></i>تعديل أخير</a><span style="color:var(--m);font-size:.8rem">عشان التعديل الجاي يبقى الأخير</span></div></header>
+<main class="wrap"><section class="hero" style="padding-bottom:10px"><h1>احسب <em>سعرك</em></h1><p>حط ساعاتك الحقيقية، وسعر الساعة اللي عايزه، وساعات التعديل اللي بتيجي على الآخر. الحاسبة تقولك بتاخد كام فعلاً، وسعر ساعتك الحقيقي، والسعر اللي كان لازم تقوله.</p></section>
+
+<div class="calc">
+<label for="h">ساعات الشغل <span class="hint">الساعات اللي قعدت فيها فعلاً، مش اللي قلت عليها</span></label>
+<input id="h" type="number" inputmode="decimal" min="0" step="0.5" value="8">
+<label for="r">سعر الساعة اللي عايزه ($) <span class="hint">الرقم اللي نفسك تقبضه في الساعة</span></label>
+<input id="r" type="number" inputmode="decimal" min="0" step="1" value="100">
+<label for="e">ساعات التعديل الحقيقية <span class="hint">جولات التعديل والتصدير والمكالمات، بالساعات</span></label>
+<input id="e" type="number" inputmode="decimal" min="0" step="0.5" value="3">
+<label for="c">نسبة التكاليف % <span class="hint">سوفتويير وضرايب ومصاريف تحويل، من إجمالي السعر</span></label>
+<input id="c" type="number" inputmode="decimal" min="0" max="95" step="1" value="20">
+</div>
+
+<div class="res">
+<div class="r"><span>السعر اللي قلته</span><b id="o1">$800</b></div>
+<div class="r"><span>الفلوس اللي بتوصلك بعد التكاليف</span><b id="o2">$640</b></div>
+<div class="r"><span>سعر ساعتك الحقيقي</span><b id="o3">$58</b></div>
+<div class="r hi"><span>السعر اللي كان لازم تقوله</span><b id="o4">$1,375</b></div>
+</div>
+<p class="f" id="gap">الفرق بين اللي قلته واللي كان لازم تقوله: <b style="color:var(--y)">$575</b> على نفس الشغل.</p>
+
+<h2 class="s">الحساب</h2>
+<div class="calc">
+<div class="fl"><span>السعر = ساعات الشغل × سعر الساعة</span><code id="f1">8 × 100 = 800</code></div>
+<div class="fl"><span>الفلوس اللي بتوصلك = السعر × (1 − نسبة التكاليف)</span><code id="f2">800 × 0.80 = 640</code></div>
+<div class="fl"><span>سعر ساعتك الحقيقي = الفلوس ÷ (ساعات الشغل + ساعات التعديل)</span><code id="f3">640 ÷ 11 = 58</code></div>
+<div class="fl"><span>السعر الصح = (الساعات كلها × سعر الساعة) ÷ (1 − نسبة التكاليف)</span><code id="f4">11 × 100 ÷ 0.80 = 1,375</code></div>
+</div>
+
+<h2 class="s">مثال جاهز</h2>
+<div class="ex">
+<h3>شغل 8 ساعات، سعر ساعتك 100، تعديل 3 ساعات، تكاليف 20%</h3>
+<table>
+<tr><td>قلت للعميل</td><td>$800</td></tr>
+<tr><td>بعد التكاليف (20%)</td><td>$640</td></tr>
+<tr><td>ساعاتك الحقيقية</td><td>11 ساعة</td></tr>
+<tr><td>سعر ساعتك الحقيقي</td><td>$58</td></tr>
+<tr class="big"><td>اللي كان لازم تقوله</td><td>$1,375</td></tr>
+</table>
+</div>
+<p class="f">نفس الشغل، نفس الساعات، نفس التكاليف. الفرق إنك حسبت ساعات التعديل والتكاليف قبل ما تقول السعر، مش بعده.</p>
+</main>
+<div class="wrap"><a class="more" href="revision.html">شوف كمان: بند التعديل الجاهز للنسخ ←</a></div>
+<div class="wrap"><div class="foot">تعديل أخير @taadilakheer</div></div>
+<nav class="nav"><a href="./">الرئيسية</a><a href="prompts.html">برومتات</a><a href="contract.html">العقد</a><a href="planner.html">الجدول</a></nav>
+<script>
+var n=function(v){return isFinite(v)?v:0};
+var money=function(v){return '$'+Math.round(v).toLocaleString('en-US')};
+function calc(){
+ var h=n(parseFloat(document.getElementById('h').value)),r=n(parseFloat(document.getElementById('r').value)),
+     e=n(parseFloat(document.getElementById('e').value)),c=n(parseFloat(document.getElementById('c').value));
+ if(c>=100)c=95; if(c<0)c=0;
+ var quote=h*r,total=h+e,cash=quote*(1-c/100),real=total>0?cash/total:0,corr=total*r/(1-c/100);
+ document.getElementById('o1').textContent=money(quote);
+ document.getElementById('o2').textContent=money(cash);
+ document.getElementById('o3').textContent=money(real);
+ document.getElementById('o4').textContent=money(corr);
+ document.getElementById('gap').innerHTML='الفرق بين اللي قلته واللي كان لازم تقوله: <b style="color:var(--y)">'+money(corr-quote)+'</b> على نفس الشغل.';
+ document.getElementById('f1').textContent=h+' × '+r+' = '+Math.round(quote);
+ document.getElementById('f2').textContent=Math.round(quote)+' × '+(1-c/100).toFixed(2)+' = '+Math.round(cash);
+ document.getElementById('f3').textContent=Math.round(cash)+' ÷ '+total+' = '+Math.round(real);
+ document.getElementById('f4').textContent=total+' × '+r+' ÷ '+(1-c/100).toFixed(2)+' = '+Math.round(corr).toLocaleString('en-US');
+}
+['h','r','e','c'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
+calc();
+</script>
+</body></html>

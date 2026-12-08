@@ -1,0 +1,60 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0B0B0C"><title>بند التعديل | تعديل أخير</title><meta name="description" content="بند التعديل جاهز للنسخ في عرضك: جولتين تعديل مشمولين، وأي جولة زيادة بالساعات اللي بتاخدها فعلاً."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<style>
+.card p b{color:var(--y)}
+.two{display:grid;grid-template-columns:1fr;gap:10px}
+.list{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:16px 18px}
+.list h3{font-size:.95rem;font-weight:900;margin-bottom:8px}
+.list.ok h3{color:var(--y)}.list.no h3{color:#FF8A8A}
+.list ul{list-style:none;padding:0;margin:0}
+.list li{font-size:.93rem;color:#E8E8EA;padding:5px 0 5px 0;border-bottom:1px solid var(--b);line-height:1.6}
+.list li:last-child{border-bottom:0}
+.money{background:var(--c2);border:1px solid var(--b);border-radius:20px;padding:18px;margin-bottom:12px}
+.money table{width:100%;border-collapse:collapse}
+.money td{padding:8px 0;border-bottom:1px solid var(--b);font-size:.95rem}
+.money tr:last-child td{border-bottom:0}
+.money td:last-child{text-align:left;font-weight:900;white-space:nowrap;color:var(--y)}
+.more{display:block;margin:6px 0 10px;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:14px 16px;font-size:.92rem;font-weight:800;color:var(--y);text-align:center}
+</style></head><body>
+<header class="top"><div class="wrap"><a href="./" class="logo"><i></i>تعديل أخير</a><span style="color:var(--m);font-size:.8rem">عشان التعديل الجاي يبقى الأخير</span></div></header>
+<main class="wrap"><section class="hero" style="padding-bottom:10px"><h1>بند <em>التعديل</em></h1><p>انسخ البند ده في العرض اللي بتبعته. جولتين تعديل مشمولين في السعر، وأي جولة زيادة بتتحسب بالساعات اللي بتاخدها فعلاً، مش بالكلام.</p></section>
+
+<div class="card"><h3>النسخة القصيرة</h3><p id="v1">السعر ده بيشمل جولتين تعديل. الجولة الأولى بعد التسليم الأول، والتانية بعد التعديلات الأولى، والاتنين خلال ٧ أيام من التسليم.
+أي جولة تعديل زيادة بتتحسب بالساعات اللي بتاخدها فعلاً، بسعر الساعة المتفق عليه، وبتتأكد معاك قبل ما أبدأ فيها.
+التعديلات اللي بتغيّر المطلوب نفسه — مقاس جديد، فكرة جديدة، أو عنصر مش في البريف — بتتحسب كطلب إضافي لوحده، بسعره ووقته.</p><button class="btn" onclick="c('v1',this)">انسخ البند</button></div>
+
+<div class="card"><h3>نسخة سطر واحد</h3><p id="v2">جولتين تعديل مشمولين في السعر، وأي جولة زيادة بتتحسب بالساعات اللي بتاخدها فعلاً وبنفس سعر الساعة.</p><button class="btn" onclick="c('v2',this)">انسخ السطر</button></div>
+
+<h2 class="s">إيه اللي جولة وإيه اللي طلب</h2>
+<div class="two">
+<div class="list ok"><h3>ده جولة تعديل</h3><ul>
+<li>تغيير في الألوان أو الخط أو الترتيب جوه نفس الفكرة</li>
+<li>تعديل النص اللي إنت بعته</li>
+<li>تصغير أو تكبير عنصر موجود</li>
+<li>مسافات ومحاذاة وتفاصيل الشكل</li>
+</ul></div>
+<div class="list no"><h3>وده طلب إضافي</h3><ul>
+<li>فكرة جديدة أو اتجاه مختلف</li>
+<li>مقاس أو صيغة أو نسخة زيادة</li>
+<li>عنصر جديد مش في البريف (صفحة، بانر، نسخة تانية)</li>
+<li>تغيير الجمهور أو الرسالة</li>
+</ul></div>
+</div>
+
+<h2 class="s">ليه جولتين بس</h2>
+<div class="money">
+<table>
+<tr><td>الجولة الأولى على شغل ١٠ ساعات</td><td>ساعة ونص</td></tr>
+<tr><td>الجولة التالتة (بتفتح التصدير والمقاسات والموك أب)</td><td>٤ ساعات</td></tr>
+<tr><td>شغل بـ ٤٠٠ دولار وجولتين</td><td>٤٠ دولار في الساعة</td></tr>
+<tr><td>نفس الشغل وأربع جولات</td><td>٢٢ دولار في الساعة</td></tr>
+</table>
+</div>
+<p class="f" style="color:var(--m);font-size:.9rem">الجولة التالتة مش جولة زيادة صغيرة. هي اللي بترجع تفتح الشغل كله، فبتتحسب بسعرها الحقيقي، والعميل بيوافق عليها قبل ما تبدأ.</p>
+
+<div class="card"><h3>ليه البند ده مش عقاب للعميل</h3><p>البند بيوضح من الأول إن التعديل ليه وقت وسعر، فالعميل بيطلب اللي محتاجه فعلاً، وإنت بتقول رأيك من غير ما تحس إنك بتخسر العميل. اللي بيحصل من غير البند إن التعديلات بتتاكل من وقت الشغل اللي بعده، وساعتها اللي بيخسر هو الشغل نفسه.</p></div>
+</main>
+<div class="wrap"><a class="more" href="calculator.html">شوف كمان: حاسبة السعر ←</a></div>
+<div class="wrap"><div class="foot">تعديل أخير @taadilakheer</div></div>
+<nav class="nav"><a href="./">الرئيسية</a><a href="prompts.html">برومتات</a><a href="contract.html">العقد</a><a href="planner.html">الجدول</a></nav>
+<script>function c(id,b){navigator.clipboard.writeText(document.getElementById(id).innerText).then(function(){var o=b.textContent;b.textContent='اتنسخ ✓';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1600)})}</script>
+</body></html>

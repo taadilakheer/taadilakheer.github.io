@@ -32,7 +32,7 @@
 <div class="calc">
 <label for="h">ساعات الشغل <span class="hint">الساعات اللي قعدت فيها فعلاً، مش اللي قلت عليها</span></label>
 <input id="h" type="number" inputmode="decimal" min="0" step="0.5" value="8">
-<label for="r">سعر الساعة اللي عايزه ($) <span class="hint">الرقم اللي نفسك تقبضه في الساعة</span></label>
+<label for="r">سعر الساعة اللي عايزه (جنيه) <span class="hint">الرقم اللي نفسك تقبضه في الساعة</span></label>
 <input id="r" type="number" inputmode="decimal" min="0" step="1" value="100">
 <label for="e">ساعات التعديل الحقيقية <span class="hint">جولات التعديل والتصدير والمكالمات، بالساعات</span></label>
 <input id="e" type="number" inputmode="decimal" min="0" step="0.5" value="3">
@@ -41,14 +41,15 @@
 </div>
 
 <div class="res">
-<div class="r"><span>السعر اللي قلته</span><b id="o1">$800</b></div>
-<div class="r"><span>الفلوس اللي بتوصلك بعد التكاليف</span><b id="o2">$640</b></div>
-<div class="r"><span>سعر ساعتك الحقيقي</span><b id="o3">$58</b></div>
-<div class="r hi"><span>السعر اللي كان لازم تقوله</span><b id="o4">$1,375</b></div>
+<div class="r"><span>السعر اللي قلته</span><b id="o1">800 جنيه</b></div>
+<div class="r"><span>الفلوس اللي بتوصلك بعد التكاليف</span><b id="o2">640 جنيه</b></div>
+<div class="r"><span>سعر ساعتك الحقيقي</span><b id="o3">58 جنيه</b></div>
+<div class="r hi"><span>السعر اللي كان لازم تقوله</span><b id="o4">1,375 جنيه</b></div>
 </div>
-<p class="f" id="gap">الفرق بين اللي قلته واللي كان لازم تقوله: <b style="color:var(--y)">$575</b> على نفس الشغل.</p>
+<p class="f" id="gap">الفرق بين اللي قلته واللي كان لازم تقوله: <b style="color:var(--y)">575 جنيه</b> على نفس الشغل.</p>
 
 <h2 class="s">الحساب</h2>
+<p class="f" style="margin:0 0 10px">كل الأرقام بالجنيه المصري.</p>
 <div class="calc">
 <div class="fl"><span>السعر = ساعات الشغل × سعر الساعة</span><code id="f1">8 × 100 = 800</code></div>
 <div class="fl"><span>الفلوس اللي بتوصلك = السعر × (1 − نسبة التكاليف)</span><code id="f2">800 × 0.80 = 640</code></div>
@@ -60,11 +61,11 @@
 <div class="ex">
 <h3>شغل 8 ساعات، سعر ساعتك 100، تعديل 3 ساعات، تكاليف 20%</h3>
 <table>
-<tr><td>قلت للعميل</td><td>$800</td></tr>
-<tr><td>بعد التكاليف (20%)</td><td>$640</td></tr>
+<tr><td>قلت للعميل</td><td>800 جنيه</td></tr>
+<tr><td>بعد التكاليف (20%)</td><td>640 جنيه</td></tr>
 <tr><td>ساعاتك الحقيقية</td><td>11 ساعة</td></tr>
-<tr><td>سعر ساعتك الحقيقي</td><td>$58</td></tr>
-<tr class="big"><td>اللي كان لازم تقوله</td><td>$1,375</td></tr>
+<tr><td>سعر ساعتك الحقيقي</td><td>58 جنيه</td></tr>
+<tr class="big"><td>اللي كان لازم تقوله</td><td>1,375 جنيه</td></tr>
 </table>
 </div>
 <p class="f">نفس الشغل، نفس الساعات، نفس التكاليف. الفرق إنك حسبت ساعات التعديل والتكاليف قبل ما تقول السعر، مش بعده.</p>
@@ -74,7 +75,7 @@
 <nav class="nav"><a href="./">الرئيسية</a><a href="prompts.html">برومتات</a><a href="contract.html">العقد</a><a href="planner.html">الجدول</a></nav>
 <script>
 var n=function(v){return isFinite(v)?v:0};
-var money=function(v){return '$'+Math.round(v).toLocaleString('en-US')};
+var money=function(v){return Math.round(v).toLocaleString('en-US')+' جنيه'};
 function calc(){
  var h=n(parseFloat(document.getElementById('h').value)),r=n(parseFloat(document.getElementById('r').value)),
      e=n(parseFloat(document.getElementById('e').value)),c=n(parseFloat(document.getElementById('c').value));
@@ -85,9 +86,9 @@ function calc(){
  document.getElementById('o3').textContent=money(real);
  document.getElementById('o4').textContent=money(corr);
  document.getElementById('gap').innerHTML='الفرق بين اللي قلته واللي كان لازم تقوله: <b style="color:var(--y)">'+money(corr-quote)+'</b> على نفس الشغل.';
- document.getElementById('f1').textContent=h+' × '+r+' = '+Math.round(quote);
- document.getElementById('f2').textContent=Math.round(quote)+' × '+(1-c/100).toFixed(2)+' = '+Math.round(cash);
- document.getElementById('f3').textContent=Math.round(cash)+' ÷ '+total+' = '+Math.round(real);
+ document.getElementById('f1').textContent=h+' × '+r+' = '+Math.round(quote).toLocaleString('en-US');
+ document.getElementById('f2').textContent=Math.round(quote).toLocaleString('en-US')+' × '+(1-c/100).toFixed(2)+' = '+Math.round(cash).toLocaleString('en-US');
+ document.getElementById('f3').textContent=Math.round(cash).toLocaleString('en-US')+' ÷ '+total+' = '+Math.round(real).toLocaleString('en-US');
  document.getElementById('f4').textContent=total+' × '+r+' ÷ '+(1-c/100).toFixed(2)+' = '+Math.round(corr).toLocaleString('en-US');
 }
 ['h','r','e','c'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});

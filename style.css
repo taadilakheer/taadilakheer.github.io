@@ -1,6 +1,7 @@
 :root{--y:#FFC400;--bg:#0B0B0C;--c:#161617;--c2:#1F1F21;--b:#2A2A2D;--t:#F5F5F5;--m:#A0A0A6}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth}
+input[type=number]{-moz-appearance:textfield;appearance:textfield}input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;appearance:none;margin:0}
 body{font-family:'Cairo',system-ui,sans-serif;background:var(--bg);color:var(--t);line-height:1.75;padding-bottom:84px}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:720px;margin:0 auto;padding:0 18px}

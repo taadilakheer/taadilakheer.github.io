@@ -45,11 +45,11 @@ h2.s{font-weight:900}
 <main class="wrap"><section class="hero" style="padding-bottom:10px"><h1>نسبة <em>أكبر عميل</em></h1><p>حط دخلك الشهراني، وأكبر عميل بيدفع كام، ومصاريفك الثابتة. الحاسبة تقولك نسبة أكبر عميل من دخلك، وصافيك لو العميل ده مشي، وعدد العملاء اللي محتاجهم بداله.</p></section>
 
 <div class="calc">
-<label for="h">الدخل الشهري <span class="hint">كل اللي بيخش في الشهر، بالجنيه</span></label>
+<label for="h">الدخل الشهري <span class="hint">كل اللي بيخش في الشهر، بالدولار</span></label>
 <input id="h" type="number" inputmode="decimal" min="0" step="500" value="20000">
-<label for="c">أكبر عميل بيدفع كام في الشهر <span class="hint">العميل الواحد اللي بيمثّل أكبر رقم، بالجنيه</span></label>
+<label for="c">أكبر عميل بيدفع كام في الشهر <span class="hint">العميل الواحد اللي بيمثّل أكبر رقم، بالدولار</span></label>
 <input id="c" type="number" inputmode="decimal" min="0" step="500" value="12000">
-<label for="f">المصاريف الثابتة في الشهر <span class="hint">سوفتويير ونت وضرايب وحصة البيت، بالجنيه</span></label>
+<label for="f">المصاريف الثابتة في الشهر <span class="hint">سوفتويير ونت وضرايب وحصة البيت، بالدولار</span></label>
 <input id="f" type="number" inputmode="decimal" min="0" step="500" value="6000">
 </div>
 
@@ -57,18 +57,18 @@ h2.s{font-weight:900}
 <span class="lbl">نسبة أكبر عميل من دخلك</span>
 <div class="num" id="o1">60٪</div>
 <span class="pill" id="pill">فوق السقف</span>
-<span class="ceil" id="ceil">السقف ٣٠٪ من دخلك = 6,000 جنيه</span>
+<span class="ceil" id="ceil">السقف ٣٠٪ من دخلك = 6,000 دولار</span>
 </div>
 
 <div class="res">
-<div class="r"><span>الصافي الحالي<small>الدخل ناقص المصاريف الثابتة</small></span><b id="o2">14,000 جنيه</b></div>
-<div class="r"><span>الصافي لو العميل مشي<small>الدخل ناقص أكبر عميل، ناقص المصاريف</small></span><b id="o3">2,000 جنيه</b></div>
+<div class="r"><span>الصافي الحالي<small>الدخل ناقص المصاريف الثابتة</small></span><b id="o2">14,000 دولار</b></div>
+<div class="r"><span>الصافي لو العميل مشي<small>الدخل ناقص أكبر عميل، ناقص المصاريف</small></span><b id="o3">2,000 دولار</b></div>
 <div class="r warn"><span>نسبة الهبوط في الصافي<small id="dropsub">من 14,000 لـ 2,000</small></span><b id="o4">86٪</b></div>
-<div class="r"><span>عملاء جداد مطلوبين<small>على أساس عميل بديل بـ3,000 جنيه في الشهر</small></span><b id="o5">4</b></div>
+<div class="r"><span>عملاء جداد مطلوبين<small>على أساس عميل بديل بـ3,000 دولار في الشهر</small></span><b id="o5">4</b></div>
 </div>
 
 <h2 class="s">الحساب</h2>
-<p class="f" style="margin:0 0 10px">كل الأرقام بالجنيه المصري، والمصاريف محسوبة ثابتة مش نسبة من الدخل.</p>
+<p class="f" style="margin:0 0 10px">كل الأرقام بالدولار، والمصاريف محسوبة ثابتة مش نسبة من الدخل.</p>
 <div class="calc">
 <div class="fl"><span>نسبة أكبر عميل = أكبر عميل ÷ الدخل الشهري</span><code id="f1">12000 ÷ 20000 = 60%</code></div>
 <div class="fl"><span>السقف = ٣٠٪ × الدخل الشهري</span><code id="f2">0.30 × 20000 = 6000</code></div>
@@ -87,9 +87,9 @@ h2.s{font-weight:900}
 <h3>دخل 20,000، أكبر عميل 12,000، مصاريف 6,000</h3>
 <table>
 <tr><td>نسبة أكبر عميل</td><td>60٪</td></tr>
-<tr><td>السقف (٣٠٪)</td><td>6,000 جنيه</td></tr>
-<tr><td>الصافي الحالي</td><td>14,000 جنيه</td></tr>
-<tr><td>الصافي لو مشي</td><td>2,000 جنيه</td></tr>
+<tr><td>السقف (٣٠٪)</td><td>6,000 دولار</td></tr>
+<tr><td>الصافي الحالي</td><td>14,000 دولار</td></tr>
+<tr><td>الصافي لو مشي</td><td>2,000 دولار</td></tr>
 <tr class="big"><td>الهبوط في الصافي</td><td>86٪</td></tr>
 <tr><td>عملاء بداله</td><td>4 عملاء</td></tr>
 </table>
@@ -115,9 +115,9 @@ function calc(){
  document.getElementById('o1').textContent=pct(share);
  if(share<=0.3){box.className='big ok';pill.textContent='تحت السقف';}
  else{box.className='big bad';pill.textContent='فوق السقف';}
- document.getElementById('ceil').textContent='السقف ٣٠٪ من دخلك = '+num(ceiling)+' جنيه';
- document.getElementById('o2').textContent=num(netNow)+' جنيه';
- document.getElementById('o3').textContent=num(netAfter)+' جنيه';
+ document.getElementById('ceil').textContent='السقف ٣٠٪ من دخلك = '+num(ceiling)+' دولار';
+ document.getElementById('o2').textContent=num(netNow)+' دولار';
+ document.getElementById('o3').textContent=num(netAfter)+' دولار';
  document.getElementById('o4').textContent=drop===null?'—':Math.round(drop*100)+'٪';
  document.getElementById('dropsub').textContent=drop===null?'المصاريف أكبر من الدخل':'من '+num(netNow)+' لـ '+num(netAfter)+'، بالظبط '+(Math.round(drop*1000)/10)+'٪';
  document.getElementById('o5').textContent=need+' عملاء';

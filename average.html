@@ -1,0 +1,143 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111111"><title>متوسط الشهر | تعديل أخير</title><meta name="description" content="حاسبة متوسط الدخل: آخر ٦ شهور، المتوسط الشهري، اللي تقدر تقبضه، وكام شهر تقدر تعدّي من غير شغل."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<style>
+:root{--y:#FFC914;--bg:#111111;--c:#1A1A1A;--c2:#232323;--b:#2E2E2E;--t:#F7F7F7;--m:#A6A6AC;--red:#E02D2D}
+body{font-family:'Noto Kufi Arabic',system-ui,sans-serif;font-weight:700;line-height:1.85}
+.hero h1{font-weight:900}
+.hero h1 em{color:var(--y)}
+h2.s{font-weight:900}
+.calc{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:18px;margin-bottom:14px}
+.calc label{display:block;font-weight:900;font-size:.95rem;margin:12px 0 6px}
+.calc label:first-child{margin-top:0}
+.calc .hint{color:var(--m);font-weight:700;font-size:.78rem;display:block;margin-top:2px}
+.calc input{width:100%;font:inherit;font-weight:900;font-size:1.15rem;background:var(--c2);color:var(--t);border:1px solid var(--b);border-radius:14px;padding:12px 14px;text-align:center}
+.calc input:focus{outline:none;border-color:var(--y)}
+.big{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:18px;margin:6px 0 12px}
+.big .lbl{color:var(--m);font-size:.9rem}
+.big .num{font-size:2.6rem;font-weight:900;line-height:1.2;color:var(--y);margin:2px 0 8px}
+.big .pill{display:inline-block;font-size:.85rem;font-weight:900;padding:4px 14px;border-radius:999px}
+.big.ok .pill{background:var(--y);color:#111}
+.big.bad{border-color:var(--red)}
+.big.bad .num{color:var(--red)}
+.big.bad .pill{background:var(--red);color:#fff}
+.big .ceil{display:block;color:var(--m);font-size:.8rem;margin-top:8px}
+.res{display:grid;grid-template-columns:1fr;gap:10px;margin:6px 0 4px}
+.r{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:16px 18px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.r span{color:var(--m);font-size:.88rem}
+.r b{font-size:1.55rem;font-weight:900;color:var(--t);white-space:nowrap}
+.r.warn b{color:var(--red)}
+.r small{display:block;color:var(--m);font-size:.72rem;font-weight:700;margin-top:2px}
+.f{color:var(--m);font-size:.85rem;line-height:1.95;margin-top:10px}
+.fl{padding:10px 0;border-bottom:1px solid var(--b)}
+.fl:last-child{border-bottom:0}
+.fl span{display:block;font-size:.88rem;color:#EDEDED;font-weight:700;margin-bottom:7px;line-height:1.7}
+.fl code{display:block;font-family:ui-monospace,SFMono-Regular,monospace;background:var(--c2);border:1px solid var(--b);border-radius:10px;padding:9px 12px;color:var(--y);font-size:.9rem;direction:ltr;text-align:left;letter-spacing:.2px}
+.ex{background:var(--c2);border:1px solid var(--b);border-radius:20px;padding:18px;margin-bottom:12px}
+.ex h3{font-size:.98rem;font-weight:900;color:var(--y);margin-bottom:10px}
+.ex table{width:100%;border-collapse:collapse}
+.ex td{padding:7px 0;border-bottom:1px solid var(--b);font-size:.93rem}
+.ex tr:last-child td{border-bottom:0}
+.ex td:last-child{text-align:left;font-weight:900;white-space:nowrap}
+.ex .big td{color:var(--y)}
+.more{display:block;margin:6px 0 10px;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:14px 16px;font-size:.9rem;font-weight:900;color:var(--y);text-align:center}
+.kw{background:var(--c2);border:1px solid var(--b);border-right:4px solid var(--y);border-radius:14px;padding:12px 14px;font-size:.9rem;color:var(--m);font-weight:700;margin:6px 0 14px}.kw b{color:var(--y);font-weight:900}
+</style><body>
+<header class="top"><div class="wrap"><a href="./" class="logo"><i></i>تعديل أخير</a><span style="color:var(--m);font-size:.78rem">عشان التعديل الجاي يبقى الأخير</span></div></header>
+<div class="wrap"><div class="foot">تعديل أخير @taadilakheer</div></div>
+<nav class="nav"><a href="./">الرئيسية</a><a href="prompts.html">برومتات</a><a href="contract.html">العقد</a><a href="planner.html">الجدول</a></nav>
+<main class="wrap"><section class="hero" style="padding-bottom:10px"><h1>متوسط <em>الشهر</em></h1><p>حط اللي دخللك في آخر ٦ شهور، واللي بتقبضه لنفسك. الحاسبة تقولك متوسطك الحقيقي، والاحتياطي اللي بيتبني كل شهر، وكام شهر تقدر تعدّي من غير شغل.</p></section>
+
+<div class="calc">
+<label for="m1">الشهر الأول <span class="hint">اللي دخللك في الشهر، بالدولار</span></label>
+<input id="m1" type="number" inputmode="decimal" min="0" step="100" value="2600">
+<label for="m2">الشهر التاني <span class="hint">حتى لو صفر، اكتب صفر</span></label>
+<input id="m2" type="number" inputmode="decimal" min="0" step="100" value="2800">
+<label for="m3">الشهر التالت</label>
+<input id="m3" type="number" inputmode="decimal" min="0" step="100" value="3200">
+<label for="m4">الشهر الرابع</label>
+<input id="m4" type="number" inputmode="decimal" min="0" step="100" value="2600">
+<label for="m5">الشهر الخامس <span class="hint">الشهر الوحش برضه بيتحسب</span></label>
+<input id="m5" type="number" inputmode="decimal" min="0" step="100" value="400">
+<label for="m6">الشهر السادس</label>
+<input id="m6" type="number" inputmode="decimal" min="0" step="100" value="2800">
+<label for="pay">بتقبض نفسك كام في الشهر <span class="hint">اللي بتحوّله لحساب البيت، بالدولار</span></label>
+<input id="pay" type="number" inputmode="decimal" min="0" step="100" value="2000">
+</div>
+
+<div class="big ok" id="box">
+<span class="lbl">متوسط الشهر الحقيقي</span>
+<div class="num" id="o1">2,400 دولار</div>
+<span class="pill" id="pill">تحت المتوسط</span>
+<span class="ceil" id="ceil">على آخر ٦ شهور</span>
+</div>
+
+<div class="res">
+<div class="r"><span>إجمالي آخر ٦ شهور<small>مجموع اللي دخل، مش المتوسط</small></span><b id="o2">14,400 دولار</b></div>
+<div class="r"><span>أقل شهر<small>الشهر اللي خبط</small></span><b id="o3">400 دولار</b></div>
+<div class="r"><span>أعلى شهر<small>الشهر اللي حسّسك إنك غني</small></span><b id="o4">3,200 دولار</b></div>
+<div class="r" id="r5"><span>الاحتياطي الشهري<small>المتوسط ناقص اللي بتقبضه</small></span><b id="o5">400 دولار</b></div>
+<div class="r"><span>كام شهر تقدر تعدّي من غير شغل<small>الاحتياطي المتراكم على المتوسط</small></span><b id="o6">شهر</b></div>
+</div>
+
+<h2 class="s">الحساب</h2>
+<p class="f" style="margin:0 0 10px">كل الأرقام بالدولار، والمتوسط بيتحسب على ٦ شهور مهما كتبت.</p>
+<div class="calc">
+<div class="fl"><span>إجمالي آخر ٦ شهور = مجموع الشهور</span><code id="f1">2600 + 2800 + 3200 + 2600 + 400 + 2800 = 14400</code></div>
+<div class="fl"><span>المتوسط = الإجمالي ÷ ٦</span><code id="f2">14400 ÷ 6 = 2400</code></div>
+<div class="fl"><span>الاحتياطي الشهري = المتوسط − اللي بتقبضه</span><code id="f3">2400 − 2000 = 400</code></div>
+<div class="fl"><span>الاحتياطي بعد ٦ شهور = الاحتياطي الشهري × ٦</span><code id="f4">400 × 6 = 2400</code></div>
+<div class="fl"><span>كام شهر تعدّي = الاحتياطي المتراكم ÷ المتوسط</span><code id="f5">2400 ÷ 2400 = 1</code></div>
+</div>
+
+<h2 class="s">ليه المتوسط مش آخر شهر</h2>
+<div class="card"><p>آخر شهر بيكدب. لو كان شهر قوي، هتصرف على أساس إن ده مستواك. ولو كان شهر وحش، هتعيش على أقل من اللي إنت بتستحقه.
+المتوسط على ٦ شهور هو الرقم الوحيد اللي عارف إن الشغل مش ثابت. اللي بتقبضه لنفسك يبقى أقل منه، والفرق هو اللي بيغطي الشهر اللي مفيش فيه شغل.</p></div>
+
+<h2 class="s">مثال جاهز</h2>
+<div class="ex">
+<h3>2,600 / 2,800 / 3,200 / 2,600 / 400 / 2,800 — وبتقبض 2,000</h3>
+<table>
+<tr><td>إجمالي آخر ٦ شهور</td><td>14,400 دولار</td></tr>
+<tr><td>المتوسط الشهري</td><td>2,400 دولار</td></tr>
+<tr><td>أقل شهر</td><td>400 دولار</td></tr>
+<tr><td>أعلى شهر</td><td>3,200 دولار</td></tr>
+<tr class="big"><td>الاحتياطي في الشهر</td><td>400 دولار</td></tr>
+<tr><td>شهور تغطيها بعد ٦ شهور</td><td>شهر واحد</td></tr>
+</table>
+</div>
+<p class="f">الشهر اللي دخل فيه ٤٠٠ عدّى زي أي شهر، لأن اللي بيصرف في البيت مش شايف الشهر، شايف اللي وصله.</p>
+</main>
+<div class="wrap"><a class="more" href="concentration.html">شوف كمان: نسبة أكبر عميل ←</a></div>
+<div class="wrap"><div class="kw">من الريل؟ اكتب <b>متوسط</b> في الكومنتات، واللينك ده هو اللي هيوصلك.</div></div>
+<script>
+var n=function(v){return isFinite(v)&&v>0?v:0};
+var num=function(v){return Math.round(v).toLocaleString('en-US')};
+var ids=['m1','m2','m3','m4','m5','m6'];
+function calc(){
+ var vals=ids.map(function(i){return n(parseFloat(document.getElementById(i).value))});
+ var total=vals.reduce(function(a,b){return a+b},0);
+ var avg=total/6;
+ var pay=n(parseFloat(document.getElementById('pay').value));
+ var buf=avg-pay;
+ var minM=Math.min.apply(null,vals), maxM=Math.max.apply(null,vals);
+ var cover=avg>0?(Math.round(((buf*6)/avg)*10)/10):0;
+ document.getElementById('o1').textContent=num(avg)+' دولار';
+ document.getElementById('o2').textContent=num(total)+' دولار';
+ document.getElementById('o3').textContent=num(minM)+' دولار';
+ document.getElementById('o4').textContent=num(maxM)+' دولار';
+ document.getElementById('o5').textContent=num(buf)+' دولار';
+ document.getElementById('o6').textContent=(cover===1?'شهر واحد':cover+' شهور');
+ var box=document.getElementById('box'), pill=document.getElementById('pill');
+ if(buf<0){box.className='big bad'; pill.textContent='بتقبض أكتر من متوسطك';}
+ else {box.className='big ok'; pill.textContent='تحت المتوسط';}
+ document.getElementById('r5').className=(buf<0)?'r warn':'r';
+ document.getElementById('ceil').textContent='على آخر ٦ شهور، وأقل شهر فيهم '+num(minM)+' دولار';
+ document.getElementById('f1').textContent=vals.map(num).join(' + ')+' = '+num(total);
+ document.getElementById('f2').textContent=num(total)+' ÷ 6 = '+num(avg);
+ document.getElementById('f3').textContent=num(avg)+' − '+num(pay)+' = '+num(buf);
+ document.getElementById('f4').textContent=num(buf)+' × 6 = '+num(buf*6);
+ document.getElementById('f5').textContent=(avg>0)?(num(buf*6)+' ÷ '+num(avg)+' = '+cover):'—';
+}
+ids.concat(['pay']).forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
+calc();
+</script>
+</body></html>

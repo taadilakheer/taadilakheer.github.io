@@ -1,0 +1,134 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111111"><title>الفلوس من برة | تعديل أخير</title><meta name="description" content="حاسبة الفلوس من برة: رسوم التحويل والبنك والمنصة، الصافي اللي هيوصلك، والسعر اللي لازم تقوله عشان تستلم المبلغ كامل."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<style>
+:root{--y:#FFC914;--bg:#111111;--c:#1A1A1A;--c2:#232323;--b:#2E2E2E;--t:#F7F7F7;--m:#A6A6AC;--red:#E02D2D}
+body{font-family:'Noto Kufi Arabic',system-ui,sans-serif;font-weight:700;line-height:1.85}
+.hero h1{font-weight:900}
+.hero h1 em{color:var(--y)}
+h2.s{font-weight:900}
+.calc{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:18px;margin-bottom:14px}
+.calc label{display:block;font-weight:900;font-size:.95rem;margin:12px 0 6px}
+.calc label:first-child{margin-top:0}
+.calc .hint{color:var(--m);font-weight:700;font-size:.78rem;display:block;margin-top:2px}
+.calc input{width:100%;font:inherit;font-weight:900;font-size:1.15rem;background:var(--c2);color:var(--t);border:1px solid var(--b);border-radius:14px;padding:12px 14px;text-align:center}
+.calc input:focus{outline:none;border-color:var(--y)}
+.big{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:18px;margin:6px 0 12px}
+.big .lbl{color:var(--m);font-size:.9rem}
+.big .num{font-size:2.6rem;font-weight:900;line-height:1.2;color:var(--y);margin:2px 0 8px}
+.big .pill{display:inline-block;font-size:.85rem;font-weight:900;padding:4px 14px;border-radius:999px}
+.big.ok .pill{background:var(--y);color:#111}
+.big.bad{border-color:var(--red)}
+.big.bad .num{color:var(--red)}
+.big.bad .pill{background:var(--red);color:#fff}
+.big .ceil{display:block;color:var(--m);font-size:.8rem;margin-top:8px}
+.res{display:grid;grid-template-columns:1fr;gap:10px;margin:6px 0 4px}
+.r{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:16px 18px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.r span{color:var(--m);font-size:.88rem}
+.r b{font-size:1.55rem;font-weight:900;color:var(--t);white-space:nowrap}
+.r.warn b{color:var(--red)}
+.r small{display:block;color:var(--m);font-size:.72rem;font-weight:700;margin-top:2px}
+.f{color:var(--m);font-size:.85rem;line-height:1.95;margin-top:10px}
+.fl{padding:10px 0;border-bottom:1px solid var(--b)}
+.fl:last-child{border-bottom:0}
+.fl span{display:block;font-size:.88rem;color:#EDEDED;font-weight:700;margin-bottom:7px;line-height:1.7}
+.fl code{display:block;font-family:ui-monospace,SFMono-Regular,monospace;background:var(--c2);border:1px solid var(--b);border-radius:10px;padding:9px 12px;color:var(--y);font-size:.9rem;direction:ltr;text-align:left;letter-spacing:.2px}
+.ex{background:var(--c2);border:1px solid var(--b);border-radius:20px;padding:18px;margin-bottom:12px}
+.ex h3{font-size:.98rem;font-weight:900;color:var(--y);margin-bottom:10px}
+.ex table{width:100%;border-collapse:collapse}
+.ex td{padding:7px 0;border-bottom:1px solid var(--b);font-size:.93rem}
+.ex tr:last-child td{border-bottom:0}
+.ex td:last-child{text-align:left;font-weight:900;white-space:nowrap}
+.ex .big td{color:var(--y)}
+.more{display:block;margin:6px 0 10px;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:14px 16px;font-size:.9rem;font-weight:900;color:var(--y);text-align:center}
+.kw{background:var(--c2);border:1px solid var(--b);border-right:4px solid var(--y);border-radius:14px;padding:12px 14px;font-size:.9rem;color:var(--m);font-weight:700;margin:6px 0 14px}.kw b{color:var(--y);font-weight:900}
+</style><body>
+<header class="top"><div class="wrap"><a href="./" class="logo"><i></i>تعديل أخير</a><span style="color:var(--m);font-size:.78rem">عشان التعديل الجاي يبقى الأخير</span></div></header>
+<div class="wrap"><div class="foot">تعديل أخير @taadilakheer</div></div>
+<nav class="nav"><a href="./">الرئيسية</a><a href="prompts.html">برومتات</a><a href="contract.html">العقد</a><a href="planner.html">الجدول</a></nav>
+<main class="wrap"><section class="hero" style="padding-bottom:10px"><h1>الفلوس <em>من برة</em></h1><p>حط اللي دفعه العميل، ورسوم التحويل والبنك والمنصة. الحاسبة تقولك اللي هيوصلك فعلاً، ونسبة اللي راح، والسعر اللي لازم تقوله لو عايز تستلم المبلغ كامل.</p></section>
+
+<div class="calc">
+<label for="a">العميل دفع كام <span class="hint">المبلغ اللي على الفاتورة، بالدولار</span></label>
+<input id="a" type="number" inputmode="decimal" min="0" step="50" value="1200">
+<label for="t">رسوم التحويل <span class="hint">اللي بتاخده خدمة التحويل، بالدولار</span></label>
+<input id="t" type="number" inputmode="decimal" min="0" step="5" value="45">
+<label for="b">رسوم البنك <span class="hint">اللي بيخصمه البنك على الاستلام، بالدولار</span></label>
+<input id="b" type="number" inputmode="decimal" min="0" step="5" value="15">
+<label for="p">رسوم المنصة <span class="hint">نسبة مئوية من المبلغ</span></label>
+<input id="p" type="number" inputmode="decimal" min="0" step="0.25" value="2.75">
+</div>
+
+<div class="big ok" id="box">
+<span class="lbl">اللي هيوصلك فعلاً</span>
+<div class="num" id="o1">1,107 دولار</div>
+<span class="pill" id="pill">ناقص 93 دولار</span>
+<span class="ceil" id="ceil">من 1,200 دولار على الفاتورة</span>
+</div>
+
+<div class="res">
+<div class="r"><span>إجمالي الرسوم<small>تحويل + بنك + نسبة المنصة</small></span><b id="o2">93 دولار</b></div>
+<div class="r warn"><span>نسبة اللي راح<small>من المبلغ اللي على الفاتورة</small></span><b id="o3">7.8٪</b></div>
+<div class="r"><span>السعر اللي تقوله<small>لو عايز تستلم المبلغ كامل بعد الرسوم</small></span><b id="o4">1,296 دولار</b></div>
+</div>
+
+<h2 class="s">الحساب</h2>
+<p class="f" style="margin:0 0 10px">كل الأرقام بالدولار، والنسبة محسوبة على المبلغ اللي على الفاتورة.</p>
+<div class="calc">
+<div class="fl"><span>إجمالي الرسوم = التحويل + البنك + (النسبة × المبلغ)</span><code id="f1">45 + 15 + (2.75% × 1200) = 93</code></div>
+<div class="fl"><span>الصافي = المبلغ − إجمالي الرسوم</span><code id="f2">1200 − 93 = 1107</code></div>
+<div class="fl"><span>نسبة اللي راح = إجمالي الرسوم ÷ المبلغ</span><code id="f3">93 ÷ 1200 = 7.8%</code></div>
+<div class="fl"><span>السعر اللي تقوله = (المبلغ + التحويل + البنك) ÷ (1 − نسبة المنصة)</span><code id="f4">(1200 + 45 + 15) ÷ (1 − 0.0275) = 1296</code></div>
+</div>
+
+<h2 class="s">اكتب في العرض</h2>
+<div class="card"><p>السعر ده بالدولار، وتحويل البنك على العميل.
+الفاتورة بتتسدد خلال ٧ أيام من التسليم.
+لو الدفع اتأخر عن الميعاد، الشغل اللي بعده بيتحرك بنفس المدة.</p></div>
+
+<h2 class="s">ليه السعر مش المبلغ</h2>
+<div class="card"><p>اللي بتقوله للعميل رقم، واللي بيوصلك رقم تاني. الفرق مش كبير في المرة الواحدة، بس على ١٠ فواتير في السنة بيبقى شهر شغل كامل راح لوسطاء مش بتشوفهم.
+والسعر اللي بيغطي الرسوم مش بيبان غالي، لأنه ببساطة الرقم اللي بيوصلك منه اللي انت اتفقت عليه.</p></div>
+
+<h2 class="s">مثال جاهز</h2>
+<div class="ex">
+<h3>فاتورة 1,200 دولار، تحويل 45، بنك 15، منصة 2.75%</h3>
+<table>
+<tr><td>إجمالي الرسوم</td><td>93 دولار</td></tr>
+<tr><td>اللي وصل</td><td>1,107 دولار</td></tr>
+<tr class="big"><td>نسبة اللي راح</td><td>7.8٪</td></tr>
+<tr><td>السعر اللي يغطي الرسوم</td><td>1,296 دولار</td></tr>
+</table>
+</div>
+<p class="f">١٠ فواتير بالحساب ده = ٩٣٠ دولار في السنة، من غير أي شغل زيادة.</p>
+</main>
+<div class="wrap"><a class="more" href="calculator.html">شوف كمان: حاسبة السعر ←</a></div>
+<div class="wrap"><div class="kw">من الريل؟ اكتب <b>دولار</b> في الكومنتات، واللينك ده هو اللي هيوصلك.</div></div>
+<script>
+var n=function(v){return isFinite(v)&&v>0?v:0};
+var num=function(v){return Math.round(v).toLocaleString('en-US')};
+var r2=function(v){return (Math.round(v*10)/10).toLocaleString('en-US')};
+var pn=function(v){return (Math.round(v*100)/100).toLocaleString('en-US')};
+function calc(){
+ var a=n(parseFloat(document.getElementById('a').value));
+ var t=n(parseFloat(document.getElementById('t').value));
+ var b=n(parseFloat(document.getElementById('b').value));
+ var pr=n(parseFloat(document.getElementById('p').value))/100;
+ var pfee=a*pr;
+ var total=t+b+pfee;
+ var net=a-total;
+ var pct=a>0?total/a:0;
+ var gross=pr<1?((a+t+b)/(1-pr)):0;
+ document.getElementById('o1').textContent=num(net)+' دولار';
+ document.getElementById('o2').textContent=num(total)+' دولار';
+ document.getElementById('o3').textContent=r2(pct*100)+'٪';
+ document.getElementById('o4').textContent=num(gross)+' دولار';
+ document.getElementById('pill').textContent='ناقص '+num(total)+' دولار';
+ document.getElementById('ceil').textContent='من '+num(a)+' دولار على الفاتورة';
+ document.getElementById('f1').textContent=num(t)+' + '+num(b)+' + ('+pn(pr*100)+'% × '+num(a)+') = '+num(total);
+ document.getElementById('f2').textContent=num(a)+' − '+num(total)+' = '+num(net);
+ document.getElementById('f3').textContent=num(total)+' ÷ '+num(a)+' = '+r2(pct*100)+'%';
+ document.getElementById('f4').textContent='('+num(a)+' + '+num(t)+' + '+num(b)+') ÷ (1 − '+(Math.round(pr*10000)/10000)+') = '+num(gross);
+}
+['a','t','b','p'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
+calc();
+</script>
+</body></html>
